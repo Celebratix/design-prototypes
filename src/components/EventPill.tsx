@@ -1,0 +1,1 @@
+export { EventPill } from './EventPillFallback';

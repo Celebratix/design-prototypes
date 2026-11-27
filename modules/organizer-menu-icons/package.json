@@ -1,0 +1,7 @@
+{
+  "name": "organizer-menu-icons",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bundled Figma icons for native SwiftUI menu actions",
+  "peerDependencies": { "expo": "*", "@expo/ui": "*" }
+}

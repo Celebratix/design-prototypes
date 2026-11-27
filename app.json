@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Organizer Prototype",
+    "slug": "organizer-prototype",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/figma/event.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "io.celebratix.organizerprototype"
+    },
+    "web": {
+      "favicon": "./assets/figma/event.png"
+    },
+    "plugins": [
+      "expo-image",
+      "expo-font",
+      "expo-status-bar",
+      "expo-router",
+      "expo-asset",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Organizer Prototype to use your camera for ticket scanning.",
+          "recordAudioAndroid": false
+        }
+      ]
+    ],
+    "backgroundColor": "#0e0e0e",
+    "platforms": [
+      "ios",
+      "web"
+    ],
+    "splash": {
+      "backgroundColor": "#0e0e0e"
+    },
+    "scheme": "organizer-prototype",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "84328af1-2353-4209-b341-93875b20ce29"
+      }
+    },
+    "owner": "janskrabalek"
+  }
+}
